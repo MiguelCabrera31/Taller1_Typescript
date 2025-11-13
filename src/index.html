@@ -1,0 +1,28 @@
+<h1>{{ title }}</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Nombre</th>
+      <th>Canal</th>
+      <th>Temporadas</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let s of series; trackBy: trackById">
+      <td>{{ s.id }}</td>
+      <td>{{ s.name }}</td>
+      <td>{{ s.channel }}</td>
+      <td>{{ s.seasons }}</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="3"><strong>Promedio de temporadas</strong></td>
+      <td><strong>{{ avgSeasons }}</strong></td>
+    </tr>
+  </tfoot>
+</table>
